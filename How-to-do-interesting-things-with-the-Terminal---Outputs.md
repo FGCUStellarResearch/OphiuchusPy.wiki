@@ -1,6 +1,6 @@
 To write the output of a command to a file, there are basically 10 commonly used ways.  
 
-###Overview:
+### Overview:
 
 > <sub>*Please note that the `n.e.` in the syntax column means "not existing".*  
 There is a way, but it's too complicated to fit into the column. You can find a helpful link in the List section about it.</sub>
@@ -28,7 +28,7 @@ There is a way, but it's too complicated to fit into the column. You can find a 
     |& tee -a ||   yes    |   yes    ||   yes    |   yes    ||  append
 
 
-###List:
+### List:
 
 - `command > output.txt`
 
